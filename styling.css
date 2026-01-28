@@ -1,0 +1,62 @@
+@charset "UTF-8";
+/* CSS Document */
+
+/*
+Colours
+yellow: #fee266
+green: #7ed957
+*/
+
+@font-face {
+  font-family: 'Alyssum'; /* A name to reference the font later */
+  src: url('fonts/Alyssum.woff2') format('woff2');
+       /* url('fonts/my-custom-font.woff') format('woff'); */
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* Helps control font loading behavior for better performance */
+}
+
+
+.topnav h1 {
+	font-family: "Alyssum";
+	padding-left: 10;
+	font-size: 60;
+	text-shadow: -3px 3px 0 rgba(0, 0, 0, 0.3)
+}
+
+#header-logo {
+	object-hit: contain;
+}
+
+/* General navigation bar */
+.topnav {
+  background-color: #fee266;
+  overflow: visible;
+  display: flex;
+  align-items: center;
+  height: 100
+}
+
+/* spacer element in navbar */
+.topnav space,
+
+/* Tabs in navbar */
+.topnav a {
+  float: left;
+  color: #000000;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-family: "Alyssum";
+  font-size: 25px;
+	
+  /* tab buttons go right, other stuff go left */
+  display: inline;
+  margin-left: auto;
+}
+
+
+/* active/current tab styling */
+.topnav a.active {
+	text-shadow: -2px 2px 0 rgba(0, 0, 0, 0.3)
+}
