@@ -1,5 +1,5 @@
 :root {
-/* yellow	*/ --primary-accent-1:	#FEE36B;
+/* yellow	*/ --primary-accent-1:	#FEE266;
 /* green	*/ --primary-accent-2:	#7ED957;
 /* orange	*/ --primary-accent-3:	#FFBD59;
 
@@ -11,5 +11,5 @@
 /* blue-grey*/ --background-grey:	#959EA9;
 
 /* black	*/ --text:				#000000;
-/* .4 black */ --text-shadow:		rgba(0,0,0, 0.4);
+/* .3 black*/ --text-shadow:		rgba(0,0,0, 0.3);
 }
