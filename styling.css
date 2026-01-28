@@ -8,12 +8,12 @@ green: #7ed957
 */
 
 @font-face {
-  font-family: 'Alyssum'; /* A name to reference the font later */
+  font-family: 'Alyssum'; /* reference name */
   src: url('fonts/Alyssum.woff2') format('woff2');
-       /* url('fonts/my-custom-font.woff') format('woff'); */
+       /* url('fonts/Alyssum.woff') format('woff'); */
   font-weight: normal;
   font-style: normal;
-  font-display: swap; /* Helps control font loading behavior for better performance */
+  font-display: swap; /* (AI says:) Helps control font loading behavior for better performance */
 }
 
 
